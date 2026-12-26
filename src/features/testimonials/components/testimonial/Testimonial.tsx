@@ -40,7 +40,7 @@ export default function Testimonial({
         </div>
       </div>
       <p className={titleStyles({ variant })}>{title}</p>
-      <p className={quoteStyles({ variant })}>“{quote}”</p>
+      <p className={quoteStyles({ variant })}>“ {quote} ”</p>
     </article>
   );
 }
