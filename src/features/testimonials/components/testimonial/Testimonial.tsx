@@ -29,17 +29,13 @@ export default function Testimonial({
         />
       )}
       <div className="z-10 flex items-center gap-x-4">
-        <img
-          src={avatar}
-          alt={`${name.split(" ")[0]}'s avatar`}
-          className={avatarStyles({ variant })}
-        />
+        <img src={avatar} alt="" className={avatarStyles({ variant })} />
         <div className="flex flex-col gap-y-1">
           <p className={nameStyles({ variant })}>{name}</p>
           <p className={roleStyles({ variant })}>{role}</p>
         </div>
       </div>
-      <p className={titleStyles({ variant })}>{title}</p>
+      <h2 className={titleStyles({ variant })}>{title}</h2>
       <p className={quoteStyles({ variant })}>“ {quote} ”</p>
     </article>
   );
