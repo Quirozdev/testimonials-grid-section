@@ -7,6 +7,7 @@ export const containerStyles = cva(
       variant: {
         primary: "bg-purple-500",
         secondary: "bg-grey-500",
+        tertiary: "bg-white",
       },
     },
   },
@@ -17,6 +18,7 @@ export const nameStyles = cva("text-preset-2", {
     variant: {
       primary: "text-white",
       secondary: "text-white",
+      tertiary: "text-grey-500",
     },
   },
 });
@@ -26,6 +28,7 @@ export const roleStyles = cva("text-preset-4", {
     variant: {
       primary: "text-purple-50",
       secondary: "text-grey-200",
+      tertiary: "text-grey-400",
     },
   },
 });
@@ -35,6 +38,7 @@ export const avatarStyles = cva("size-7 rounded-full", {
     variant: {
       primary: "border-2 border-purple-300",
       secondary: "",
+      tertiary: "",
     },
   },
 });
@@ -44,6 +48,7 @@ export const titleStyles = cva("text-preset-1 z-10", {
     variant: {
       primary: "text-white",
       secondary: "text-white",
+      tertiary: "text-grey-500",
     },
   },
 });
@@ -53,6 +58,7 @@ export const quoteStyles = cva("text-preset-3 z-10", {
     variant: {
       primary: "text-purple-50",
       secondary: "text-grey-100",
+      tertiary: "text-grey-400",
     },
   },
 });

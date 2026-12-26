@@ -1,6 +1,7 @@
 import type { Testimonial } from "@/features/testimonials/model/testimonials.types";
 import DanielAvatar from "@/assets/images/image-daniel.jpg";
 import JonathanAvatar from "@/assets/images/image-jonathan.jpg";
+import JeanetteAvatar from "@/assets/images/image-jeanette.jpg";
 
 export const TESTIMONIALS: Testimonial[] = [
   {
@@ -21,5 +22,14 @@ export const TESTIMONIALS: Testimonial[] = [
     quote:
       "I started as a total newbie with virtually no coding skills. I now work as a mobile engineer for a big company. This was one of the best investments I’ve made in myself.",
     variant: "secondary",
+  },
+  {
+    name: "Jeanette Harmon",
+    role: "Verified Graduate",
+    avatar: JeanetteAvatar,
+    title: "An overall wonderful and rewarding experience",
+    quote:
+      "Thank you for the wonderful experience! I now have a job I really enjoy, and make a good living while doing something I love.",
+    variant: "tertiary",
   },
 ];
