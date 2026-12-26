@@ -1,0 +1,58 @@
+import { cva } from "class-variance-authority";
+
+export const containerStyles = cva(
+  "relative flex flex-col gap-y-4 rounded-lg  p-8 shadow-[40px_60px_50px_-47px_rgba(72,85,106,0.24)]",
+  {
+    variants: {
+      variant: {
+        primary: "bg-purple-500",
+        secondary: "bg-grey-500",
+      },
+    },
+  },
+);
+
+export const nameStyles = cva("text-preset-2", {
+  variants: {
+    variant: {
+      primary: "text-white",
+      secondary: "text-white",
+    },
+  },
+});
+
+export const roleStyles = cva("text-preset-4", {
+  variants: {
+    variant: {
+      primary: "text-purple-50",
+      secondary: "text-grey-200",
+    },
+  },
+});
+
+export const avatarStyles = cva("size-7 rounded-full", {
+  variants: {
+    variant: {
+      primary: "border-2 border-purple-300",
+      secondary: "",
+    },
+  },
+});
+
+export const titleStyles = cva("text-preset-1 z-10", {
+  variants: {
+    variant: {
+      primary: "text-white",
+      secondary: "text-white",
+    },
+  },
+});
+
+export const quoteStyles = cva("text-preset-3 z-10", {
+  variants: {
+    variant: {
+      primary: "text-purple-50",
+      secondary: "text-grey-100",
+    },
+  },
+});
